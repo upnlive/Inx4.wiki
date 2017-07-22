@@ -1,7 +1,7 @@
 # Welcome to the Inx4.org wiki!
 
 * Our Inaugural Inx4 Fourth Thursday Unconference coming July 27 2017 at [Cable Center, University of Denver]* (http://cablecenter.org/) - [located here via Google Maps](https://www.google.com/maps/place/The+Cable+Center/@39.6831854,-104.965939,17z/data=!3m1!4b1!4m5!3m4!1s0x876c7e41b913bc55:0x12229df46fed3ad5!8m2!3d39.6831854!4d-104.9637503)
-* [Our 10 Step Program](Our10StepProgram) Our evolving Ten Step Program is the event experience we are deploying as the mechanism to introduce and include attendees, break ice, frame topics and how we divide to take on challenges by conducting real world interventions to report back to the wider audience.  
+* [Our 10 Step Program](Our 10 Step Program) Our evolving Ten Step Program is the event experience we are deploying as the mechanism to introduce and include attendees, break ice, frame topics and how we divide to take on challenges by conducting real world interventions to report back to the wider audience.  
 * [Our Manifesto](OurManifesto) - we are looking to generate a shared mission, values and principles we can all agree to share by the whole community including hirers, recruiters, talent, coaches and related enterprises.
 * [Our Members](OurMembers) - Meet the experts, thought leaders, members of excluded groups and practitioners [here](OurMembers)
 
